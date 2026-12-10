@@ -1,0 +1,16 @@
+* text=auto
+*.cs text eol=lf
+*.cshtml text eol=lf
+*.csproj text eol=lf
+*.slnx text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.sql text eol=lf
+*.sh text eol=lf
+*.dockerignore text eol=lf
+*.gitattributes text eol=lf
+*.gitignore text eol=lf
+Dockerfile text eol=lf
